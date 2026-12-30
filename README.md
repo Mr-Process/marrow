@@ -2,7 +2,7 @@
 
 <img src="docs/banner.svg" alt="marrow — The good stuff from the inside of std." width="100%">
 
-[![version](https://img.shields.io/badge/version-0.1.0-7c3aed?style=flat-square)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.2.0-7c3aed?style=flat-square)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-7c3aed?style=flat-square)](LICENSE)
 [![language](https://img.shields.io/badge/language-Blood-7c3aed?style=flat-square)](https://github.com/anomalyco/blood)
 [![tests](https://img.shields.io/badge/tests-passing-2ea043?style=flat-square)](#tests)
@@ -22,7 +22,8 @@ Two small, tested helpers built on the [Blood](https://github.com/anomalyco/bloo
 
 - `sum_even(xs)` — sums the even numbers in a slice using `std.iter.filter_map_fold<u64, u64, u64>`.
 - `join_csv(xs)` — builds `1,2,3,...` in a fresh `std.bytes.Bytes` and returns its text.
-- `main` — runs both over `[1, 2, 3, 4, 6]` and prints the two lines below.
+- `canonical_uuid(text)` — parses a UUID with `std.Uuid.parse` and returns its lowercase canonical form.
+- `main` — runs all three over fixed inputs and prints the lines below.
 
 ## Build and run
 
@@ -41,6 +42,7 @@ blood build          # produces ./blood_std
 $ ./blood_std
 even sum 12
 csv 1,2,3,4,6
+uuid 017f22e2-79b0-7cc3-98c4-dc0c0c07398f
 ```
 
 ## Tests
@@ -52,7 +54,7 @@ $ blood check
 ok: check
 
 $ blood test
-ok listed=0 picked=2 executed=0 passed=2 failed=0 skipped=0 refused=0 cached=2
+ok listed=0 picked=4 executed=0 passed=4 failed=0 skipped=0 refused=0 cached=4
 
 $ blood build
 ok: built blood_std.main -> blood_std
@@ -73,7 +75,7 @@ ok: built blood_std.main -> blood_std
 - **Issues and questions:** open an [issue](https://github.com/Mr-Process/marrow/issues).
 - **Contributing:** fork the repo, work on a branch, run `blood check` and `blood test`, and open a pull request.
 - **Maintainer:** NovaTerra Ventures LLC ([Mr-Process](https://github.com/Mr-Process)).
-- **Status:** v0.1.0, built on Blood 0.0.26. Blood is pre-alpha, so expect the language to move before 1.0.
+- **Status:** v0.2.0, built on Blood 0.0.26. Blood is pre-alpha, so expect the language to move before 1.0.
 
 ## License
 
