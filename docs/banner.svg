@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="marrow">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#150a2c"/>
+      <stop offset="1" stop-color="#2a1655"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="220" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="220" fill="url(#bg)"/>
+    <g opacity="0.22"><rect x="760" y="34" width="380" height="26" rx="13" fill="#a78bfa"/><rect x="820" y="78" width="320" height="26" rx="13" fill="#c4b5fd"/><rect x="760" y="122" width="380" height="26" rx="13" fill="#7c3aed"/><rect x="880" y="166" width="260" height="26" rx="13" fill="#a78bfa"/></g>
+    <g transform="translate(48,54)">
+      <g transform="scale(1.0)">
+  <rect width="112" height="112" rx="26" fill="#160d2e"/>
+  <rect x="22" y="24" width="68" height="16" rx="8" fill="#a78bfa"/>
+  <rect x="30" y="48" width="52" height="16" rx="8" fill="#c4b5fd"/>
+  <rect x="22" y="72" width="68" height="16" rx="8" fill="#7c3aed"/>
+  <circle cx="56" cy="56" r="14" fill="#0d0620"/>
+  <circle cx="56" cy="56" r="7" fill="#ddd6fe"/>
+</g>
+    </g>
+    <text x="196" y="112" fill="#ffffff" font-size="66" font-weight="700" font-family="Menlo, Monaco, Consolas, monospace">marrow</text>
+    <text x="200" y="158" fill="#ddd6fe" font-size="25" font-family="Menlo, Monaco, Consolas, monospace">The good stuff from the inside of std.</text>
+    <text x="1152" y="196" text-anchor="end" fill="#ddd6fe" font-size="16" font-family="Menlo, Monaco, Consolas, monospace" opacity="0.85">Blood 0.0.26 · v0.1.0 · MIT</text>
+  </g>
+</svg>
