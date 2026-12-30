@@ -1,0 +1,14 @@
+// Copyright (c) 2026 NovaTerra Ventures LLC
+// SPDX-License-Identifier: MIT
+
+namespace blood_std_cli
+
+pub fn main() fails { std.sys.IoError } {
+    provide { std.sys.Host } {
+        let xs: Vec<u64> = [1u64, 2u64, 3u64, 4u64, 6u64]
+        std.sys.Stdio.write_out("even sum ${blood_std.sum_even(xs.view_of())}\n")?
+        std.sys.Stdio.write_out("csv ${blood_std.join_csv(xs.view_of())}\n")?
+        std.sys.Stdio.write_out("uuid ${blood_std.canonical_uuid("017F22E2-79B0-7CC3-98C4-DC0C0C07398F") ?? ""}\n")?
+    }
+}
+

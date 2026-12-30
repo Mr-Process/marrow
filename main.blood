@@ -29,15 +29,6 @@ pub fn canonical_uuid(text: str) -> str fails { std.Malformed } {
     std.Uuid.parse(text)?.text()
 }
 
-pub fn main() fails { std.sys.IoError } {
-    provide { std.sys.Host } {
-        let xs: Vec<u64> = [1u64, 2u64, 3u64, 4u64, 6u64]
-        std.sys.Stdio.write_out("even sum ${sum_even(xs.view_of())}\n")?
-        std.sys.Stdio.write_out("csv ${join_csv(xs.view_of())}\n")?
-        std.sys.Stdio.write_out("uuid ${canonical_uuid("017F22E2-79B0-7CC3-98C4-DC0C0C07398F") ?? ""}\n")?
-    }
-}
-
 test "the even numbers add up" {
     let xs: Vec<u64> = [1u64, 2u64, 3u64, 4u64, 6u64]
     assert sum_even(xs.view_of()) == 12u64
